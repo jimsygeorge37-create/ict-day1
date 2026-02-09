@@ -1,0 +1,27 @@
+h4{
+    color: brown;
+}
+
+#id1{
+    color: blue;
+}
+
+.box{
+    border: 2px solid rgb(143, 43, 43);
+    border-radius: 10%;
+    border-color: rgb(20, 56, 216);
+    background-color: rgba(197, 175, 212, 0.863);
+    margin-top: 1%;
+    margin-right: 30%;
+    margin-bottom: 1%;
+    margin-left: 30%;
+    box-shadow: 5px 5px 5px rgb(81, 112, 126);
+    
+    padding-left: 3%;
+    
+}
+.box button{
+    margin-left: 40%;
+    
+
+}
